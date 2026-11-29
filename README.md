@@ -51,7 +51,7 @@ Obiettivo: **la versione migliore possibile del gioco, fedele all'originale**, c
 | 🔵 **Spada laser** | Nuovo **alone luminoso** attorno alla lama, lama più definita |
 | 🔊 **Audio** | Musica, voci ed effetti |
 | 🕹️ **Controller** | Controller Xbox via XInput |
-| 🇮🇹 **Lingua** | Versione italiana completa |
+| 🌍 **Lingua** | La lingua è quella della tua copia del gioco: funzionerà con qualunque versione (italiana, inglese, ecc.). Negli screenshot si vede la versione italiana |
 | ⚙️ **Menu grafica** | Impostazioni in gioco (F10 / Indietro+Y) |
 
 ## 📸 Galleria
@@ -123,6 +123,9 @@ Non ancora. Il progetto è in sviluppo.
 
 **Servirà il gioco originale?**
 Sì. Il port non contiene e non conterrà mai file del gioco: servirà una copia originale di *Star Wars: Obi-Wan* per Xbox.
+
+**In che lingua sarà?**
+Nella lingua della tua copia del gioco. Il port usa i file della tua ISO, quindi funzionerà con qualunque versione e lingua. Io sviluppo e provo il port con la versione italiana perché sono italiano.
 
 **Perché non usare un emulatore?**
 Un port nativo è più leggero, più stabile e permette miglioramenti (widescreen, texture HD, effetti) impossibili o scomodi con un emulatore.
