@@ -53,27 +53,39 @@ Obiettivo: **la versione migliore possibile del gioco, fedele all'originale**, c
 | 🕹️ **Controller** | Controller Xbox via XInput |
 | 🌍 **Lingua** | La lingua è quella della tua copia del gioco: funzionerà con qualunque versione (italiana, inglese, ecc.). Negli screenshot si vede la versione italiana |
 | ⚙️ **Menu grafica** | Impostazioni in gioco (F10 / Indietro+Y) |
+| ✨ **ReShade e DLSS 5** | Il port è predisposto per **ReShade** e per il filtro **DLSS 5** (via ReShade), per chi vuole spingere ancora di più la grafica |
 
 ## 📸 Galleria
 
 <p align="center">
-  <img src="screenshots/07_alone_spada_corridoio.jpg" width="98%">
+  <img src="screenshots/frame_01.jpg" width="49%">
+  <img src="screenshots/frame_02.jpg" width="49%">
 </p>
 <p align="center">
-  <img src="screenshots/08_alone_spada_contro_nemici.jpg" width="49%">
-  <img src="screenshots/09_alone_spada_combattimento.jpg" width="49%">
+  <img src="screenshots/frame_03.jpg" width="49%">
+  <img src="screenshots/frame_04.jpg" width="49%">
 </p>
 <p align="center">
-  <img src="screenshots/03_lama_alone.jpg" width="49%">
-  <img src="screenshots/04_attacco_forza.jpg" width="49%">
+  <img src="screenshots/frame_05.jpg" width="49%">
+  <img src="screenshots/frame_06.jpg" width="49%">
 </p>
 <p align="center">
-  <img src="screenshots/02_coruscant_corridoio.jpg" width="49%">
-  <img src="screenshots/01_menu_missione_ita.jpg" width="49%">
+  <img src="screenshots/frame_07.jpg" width="49%">
+  <img src="screenshots/frame_08.jpg" width="49%">
+</p>
+<p align="center">
+  <img src="screenshots/frame_09.jpg" width="49%">
+  <img src="screenshots/frame_10.jpg" width="49%">
+</p>
+<p align="center">
+  <img src="screenshots/frame_11.jpg" width="49%">
+  <img src="screenshots/frame_12.jpg" width="49%">
+</p>
+<p align="center">
+  <img src="screenshots/frame_13.jpg" width="49%">
 </p>
 
-<p align="center"><i>Screenshot catturati dal port in esecuzione su PC (RTX 3080 Ti).</i></p>
-
+<p align="center"><i>Frame tratti dal video, catturati dal port in esecuzione su PC in 4K.</i></p>
 ## 🔧 Come funziona (in breve)
 
 ```
@@ -101,7 +113,8 @@ Obiettivo: **la versione migliore possibile del gioco, fedele all'originale**, c
 - [ ] Effetti grafici mancanti (cube map, ombre con confronto di profondità)
 - [ ] Correggere un crash audio raro
 - [ ] Rifinire la spada (punta, movimento veloce)
-- [ ] Upscaling DLSS
+- [x] Predisposizione per ReShade e DLSS 5
+- [ ] Rifinire DLSS 5 (piccoli artefatti)
 - [ ] **Port su PS Vita** (ricompilazione statica)
 
 ## ❓ FAQ
