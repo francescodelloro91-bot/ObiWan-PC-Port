@@ -23,6 +23,15 @@
 
 ---
 
+## 🎬 Video
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=Oz9wkzGaKdc">
+    <img src="screenshots/video_youtube.jpg" width="80%" alt="Guarda il video del port su YouTube">
+  </a>
+</p>
+<p align="center"><a href="https://www.youtube.com/watch?v=Oz9wkzGaKdc"><b>▶ Guarda alcuni momenti del port su YouTube</b></a></p>
+
 ## 🌌 Cos'è
 
 *Star Wars: Obi-Wan* (LucasArts, 2001) è uscito solo su Xbox e non è mai arrivato su PC.
@@ -60,16 +69,16 @@ Obiettivo: **la versione migliore possibile del gioco, fedele all'originale**, c
   <img src="screenshots/05_colpo_a_terra.jpg" width="49%">
 </p>
 <p align="center">
-  <img src="screenshots/07_tempio_jedi_allenamento.jpg" width="49%">
-  <img src="screenshots/08_tempio_jedi_duello.jpg" width="49%">
+  <img src="screenshots/07_obiwan_spada_primo_piano.jpg" width="49%">
+  <img src="screenshots/08_coruscant_piattaforma.jpg" width="49%">
 </p>
 <p align="center">
-  <img src="screenshots/09_tempio_jedi_gruppo.jpg" width="49%">
-  <img src="screenshots/13_coruscant_insegna.jpg" width="49%">
+  <img src="screenshots/09_spada_alone_guardia.jpg" width="49%">
+  <img src="screenshots/10_spada_alone_corridoio.jpg" width="49%">
 </p>
 <p align="center">
-  <img src="screenshots/10_palude_acqua.jpg" width="49%">
-  <img src="screenshots/11_palude_forza.jpg" width="49%">
+  <img src="screenshots/11_spada_alone_fendente.jpg" width="49%">
+  <img src="screenshots/13_spada_luce_sul_muro.jpg" width="49%">
 </p>
 <p align="center">
   <img src="screenshots/12_palude_padawan.jpg" width="98%">
