@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="screenshots/03_lama_alone.jpg" width="100%" alt="Obi-Wan con la spada laser e il nuovo alone, Coruscant">
+  <img src="screenshots/00_titolo.jpg" width="100%" alt="Schermata del titolo di Star Wars: Obi-Wan nel port PC">
 </p>
 
 <h1 align="center">⚔️ Star Wars: Obi-Wan — Native PC Port</h1>
@@ -27,7 +27,7 @@
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=Oz9wkzGaKdc">
-    <img src="screenshots/video_youtube.jpg" width="80%" alt="Guarda il video del port su YouTube">
+    <img src="screenshots/video_youtube_play.jpg" width="80%" alt="Guarda il video del port su YouTube">
   </a>
 </p>
 <p align="center"><a href="https://www.youtube.com/watch?v=Oz9wkzGaKdc"><b>▶ Guarda alcuni momenti del port su YouTube</b></a></p>
@@ -57,7 +57,7 @@ Obiettivo: **la versione migliore possibile del gioco, fedele all'originale**, c
 ## 📸 Galleria
 
 <p align="center">
-  <img src="screenshots/00_titolo.jpg" width="49%">
+  <img src="screenshots/03_lama_alone.jpg" width="49%">
   <img src="screenshots/01_menu_missione_ita.jpg" width="49%">
 </p>
 <p align="center">
@@ -69,16 +69,11 @@ Obiettivo: **la versione migliore possibile del gioco, fedele all'originale**, c
   <img src="screenshots/05_colpo_a_terra.jpg" width="49%">
 </p>
 <p align="center">
-  <img src="screenshots/07_obiwan_spada_primo_piano.jpg" width="49%">
-  <img src="screenshots/08_coruscant_piattaforma.jpg" width="49%">
+  <img src="screenshots/07_alone_spada_corridoio.jpg" width="98%">
 </p>
 <p align="center">
-  <img src="screenshots/09_spada_alone_guardia.jpg" width="49%">
-  <img src="screenshots/10_spada_alone_corridoio.jpg" width="49%">
-</p>
-<p align="center">
-  <img src="screenshots/11_spada_alone_fendente.jpg" width="49%">
-  <img src="screenshots/13_spada_luce_sul_muro.jpg" width="49%">
+  <img src="screenshots/08_alone_spada_contro_nemici.jpg" width="49%">
+  <img src="screenshots/09_alone_spada_combattimento.jpg" width="49%">
 </p>
 <p align="center">
   <img src="screenshots/12_palude_padawan.jpg" width="98%">
