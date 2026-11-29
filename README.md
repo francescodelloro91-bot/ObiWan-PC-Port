@@ -1,25 +1,24 @@
 <p align="center">
-  <img src="screenshots/00_titolo.jpg" width="100%" alt="Schermata del titolo di Star Wars: Obi-Wan nel port PC">
+  <img src="screenshots/00_titolo.jpg" width="100%" alt="Star Wars: Obi-Wan title screen running in the PC port">
 </p>
 
 <h1 align="center">⚔️ Star Wars: Obi-Wan — Native PC Port</h1>
 
 <p align="center">
-  <b>Il gioco Xbox del 2001 che gira su PC in modo nativo. Senza emulatore.</b><br>
-  <i>The 2001 Xbox exclusive running natively on Windows. No emulator.</i>
+  <b>The 2001 Xbox exclusive, running natively on Windows. No emulator.</b>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/stato-WORK%20IN%20PROGRESS-orange?style=for-the-badge" alt="Work in progress">
+  <img src="https://img.shields.io/badge/status-WORK%20IN%20PROGRESS-orange?style=for-the-badge" alt="Work in progress">
   <img src="https://img.shields.io/badge/renderer-Direct3D%2011-blue?style=for-the-badge" alt="Direct3D 11">
-  <img src="https://img.shields.io/badge/piattaforma-Windows%2010%2F11-0078D6?style=for-the-badge" alt="Windows">
-  <img src="https://img.shields.io/badge/target%20futuro-PS%20Vita-003791?style=for-the-badge" alt="PS Vita">
+  <img src="https://img.shields.io/badge/platform-Windows%2010%2F11-0078D6?style=for-the-badge" alt="Windows">
+  <img src="https://img.shields.io/badge/future%20target-PS%20Vita-003791?style=for-the-badge" alt="PS Vita">
 </p>
 
 > [!WARNING]
-> **Progetto in corso — non ancora rilasciato.**
-> Il port è giocabile in molte parti ma è ancora in sviluppo: bug, crash rari ed effetti mancanti sono normali.
-> Non esiste ancora un download. Questa pagina racconta lo stato dei lavori.
+> **Work in progress — not released yet.**
+> The port is playable in many places but still under development: bugs, rare crashes and missing effects are expected.
+> There is no download yet. This page tracks the progress of the project.
 
 ---
 
@@ -27,35 +26,35 @@
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=Oz9wkzGaKdc">
-    <img src="screenshots/video_youtube_play.jpg" width="80%" alt="Guarda il video del port su YouTube">
+    <img src="screenshots/video_youtube_play.jpg" width="80%" alt="Watch the port on YouTube">
   </a>
 </p>
-<p align="center"><a href="https://www.youtube.com/watch?v=Oz9wkzGaKdc"><b>▶ Guarda alcuni momenti del port su YouTube</b></a></p>
+<p align="center"><a href="https://www.youtube.com/watch?v=Oz9wkzGaKdc"><b>▶ Watch some moments of the port on YouTube</b></a></p>
 
-## 🌌 Cos'è
+## 🌌 What is this?
 
-*Star Wars: Obi-Wan* (LucasArts, 2001) è uscito solo su Xbox e non è mai arrivato su PC.
-Questo progetto lo porta su Windows **senza emulare la console**: il codice x86 originale del gioco viene caricato ed eseguito direttamente, mentre le parti specifiche dell'Xbox (kernel, GPU, audio, controller) vengono sostituite da implementazioni PC scritte da zero.
+*Star Wars: Obi-Wan* (LucasArts, 2001) was released only on the original Xbox and never came to PC.
+This project brings it to Windows **without emulating the console**: the game's original x86 code is loaded and executed directly, while the Xbox-specific parts (kernel, GPU, audio, controller) are replaced by PC implementations written from scratch.
 
-Obiettivo: **la versione migliore possibile del gioco, fedele all'originale**, con i vantaggi di un PC moderno.
+Goal: **the best possible version of the game, faithful to the original**, with all the advantages of a modern PC.
 
-## ✨ Cosa funziona già
+## ✨ What already works
 
 | | |
 |---|---|
-| 🎮 **Gioco** | Dall'avvio al menu, nuova partita, salvataggi, combattimento con spada laser e Forza |
-| 🗺️ **Livelli provati** | Capitoli 1–5 (Coruscant, Tempio Jedi, palude e altri) |
-| 🖥️ **Grafica** | Renderer Direct3D 11, **widescreen 16:9 corretto**, risoluzione interna fino al 4K e oltre |
-| 🚀 **Prestazioni** | **60 fps** stabili, MSAA fino a 8x |
-| 🖼️ **Texture HD** | Pacchetto di texture ad alta risoluzione caricato in sottofondo, senza scatti |
-| 🔵 **Spada laser** | Nuovo **alone luminoso** attorno alla lama, lama più definita |
-| 🔊 **Audio** | Musica, voci ed effetti |
-| 🕹️ **Controller** | Controller Xbox via XInput |
-| 🌍 **Lingua** | La lingua è quella della tua copia del gioco: funzionerà con qualunque versione (italiana, inglese, ecc.). Negli screenshot si vede la versione italiana |
-| ⚙️ **Menu grafica** | Impostazioni in gioco (F10 / Indietro+Y) |
-| ✨ **ReShade e DLSS 5** | Il port è predisposto per **ReShade** e per il filtro **DLSS 5** (via ReShade), per chi vuole spingere ancora di più la grafica |
+| 🎮 **Gameplay** | Boot to menu, new game, saves, lightsaber and Force combat |
+| 🗺️ **Tested levels** | Chapters 1–5 (Coruscant, Jedi Temple, swamp and more) |
+| 🖥️ **Graphics** | Direct3D 11 renderer, **proper 16:9 widescreen**, internal resolution up to 4K and beyond |
+| 🚀 **Performance** | Stable **60 fps**, MSAA up to 8x |
+| 🖼️ **HD textures** | High-resolution texture pack, streamed in the background without stutter |
+| 🔵 **Lightsaber** | New **glow** around the blade, sharper blade |
+| 🔊 **Audio** | Music, voices and sound effects |
+| 🕹️ **Controller** | Xbox controller via XInput |
+| 🌍 **Language** | The language is the one of your own game copy: it will work with any version (English, Italian, etc.). The screenshots show the Italian version |
+| ⚙️ **Graphics menu** | In-game settings (F10 / Back+Y) |
+| ✨ **ReShade & DLSS 5** | The port is ready for **ReShade** and the **DLSS 5** filter (through ReShade), for those who want to push the graphics even further |
 
-## 📸 Galleria
+## 📸 Gallery
 
 <p align="center">
   <img src="screenshots/frame_01.jpg" width="49%">
@@ -85,57 +84,69 @@ Obiettivo: **la versione migliore possibile del gioco, fedele all'originale**, c
   <img src="screenshots/frame_13.jpg" width="49%">
 </p>
 
-<p align="center"><i>Frame tratti dal video, catturati dal port in esecuzione su PC in 4K.</i></p>
-## 🔧 Come funziona (in breve)
+<p align="center"><i>Frames taken from the video, captured from the port running on PC in 4K.</i></p>
+
+## 🔧 How it works (in short)
 
 ```
- XBE originale (codice x86)  ──►  caricato in memoria su Windows
+ Original XBE (x86 code)  ──►  loaded into memory on Windows
           │
-          ├── Kernel Xbox      ──►  HLE: funzioni riscritte per Windows
-          ├── GPU NV2A         ──►  comandi tradotti in Direct3D 11
-          │                         (vertex shader, register combiner → pixel shader)
-          ├── Audio            ──►  stream e effetti verso l'audio di Windows
+          ├── Xbox kernel      ──►  HLE: functions rewritten for Windows
+          ├── NV2A GPU         ──►  commands translated to Direct3D 11
+          │                         (vertex shaders, register combiners → pixel shaders)
+          ├── Audio            ──►  streams and effects to Windows audio
           └── Controller       ──►  XInput
 ```
 
-- **Nessun emulatore di CPU**: il codice del gioco gira alla velocità nativa del processore.
-- **GPU a livello di comandi**: i comandi della GPU Xbox vengono letti e ricreati con shader D3D11 moderni.
-- **Miglioramenti opzionali** sopra il rendering originale: widescreen, alta risoluzione, MSAA, texture HD, alone della spada.
+- **No CPU emulation**: the game code runs at the native speed of the processor.
+- **GPU at command level**: Xbox GPU commands are read and recreated with modern D3D11 shaders.
+- **Optional enhancements** on top of the original rendering: widescreen, high resolution, MSAA, HD textures, lightsaber glow.
 
 ## 🛣️ Roadmap
 
-- [x] Avvio, menu, salvataggi
-- [x] Livelli dei capitoli 1–5 giocabili
-- [x] 60 fps, widescreen 16:9, alta risoluzione, MSAA
-- [x] Texture HD
-- [x] Alone della spada laser
-- [ ] Verifica completa di tutti i livelli fino ai titoli di coda
-- [ ] Effetti grafici mancanti (cube map, ombre con confronto di profondità)
-- [ ] Correggere un crash audio raro
-- [ ] Rifinire la spada (punta, movimento veloce)
-- [x] Predisposizione per ReShade e DLSS 5
-- [ ] Rifinire DLSS 5 (piccoli artefatti)
-- [ ] **Port su PS Vita** (ricompilazione statica)
+- [x] Boot, menus, saves
+- [x] Chapters 1–5 playable
+- [x] 60 fps, 16:9 widescreen, high resolution, MSAA
+- [x] HD textures
+- [x] Lightsaber glow
+- [x] ReShade and DLSS 5 ready
+- [ ] Full test of every level up to the end credits
+- [ ] Missing graphics effects (cube maps, depth-compare shadows)
+- [ ] Fix a rare audio crash
+- [ ] Polish the lightsaber (tip, fast movement)
+- [ ] Polish DLSS 5 (small artifacts)
+- [ ] **PS Vita port** (static recompilation)
 
 ## ❓ FAQ
 
-**Posso scaricarlo?**
-Non ancora. Il progetto è in sviluppo.
+**Can I download it?**
+Not yet. The project is still in development.
 
-**Servirà il gioco originale?**
-Sì. Il port non contiene e non conterrà mai file del gioco: servirà una copia originale di *Star Wars: Obi-Wan* per Xbox.
+**Will I need the original game?**
+Yes. The port does not and will never include any game files: you will need your own original copy of *Star Wars: Obi-Wan* for Xbox.
 
-**In che lingua sarà?**
-Nella lingua della tua copia del gioco. Il port usa i file della tua ISO, quindi funzionerà con qualunque versione e lingua. Io sviluppo e provo il port con la versione italiana perché sono italiano.
+**Which language will it be in?**
+The language of your own game copy. The port uses the files from your ISO, so it will work with any version and language. I develop and test it with the Italian version because I'm Italian.
 
-**Perché non usare un emulatore?**
-Un port nativo è più leggero, più stabile e permette miglioramenti (widescreen, texture HD, effetti) impossibili o scomodi con un emulatore.
+**Why not just use an emulator?**
+A native port is lighter, more stable and allows enhancements (widescreen, HD textures, new effects) that are impossible or awkward with an emulator.
 
-## ⚖️ Note legali
+## ⚖️ Legal
 
-Progetto amatoriale, non ufficiale e senza scopo di lucro. Non affiliato a Lucasfilm, LucasArts, Disney o Microsoft.
-*Star Wars* e *Obi-Wan* sono marchi dei rispettivi proprietari. Questo repository non distribuisce ISO, eseguibili o asset del gioco.
+Unofficial, non-profit fan project. Not affiliated with Lucasfilm, LucasArts, Disney or Microsoft.
+*Star Wars* and *Obi-Wan* are trademarks of their respective owners. This repository does not distribute ISOs, executables or game assets.
 
 ---
 
-<p align="center"><b>Che la Forza sia con te.</b> ⭐ Metti una stella per seguire i progressi!</p>
+<details>
+<summary>🇮🇹 <b>In breve, in italiano</b></summary>
+
+<br>
+
+Port nativo per PC di *Star Wars: Obi-Wan* (Xbox, 2001), **senza emulatore** e **ancora in sviluppo**: niente download per ora.
+Già funzionano: capitoli 1–5, 60 fps, widescreen 16:9, alta risoluzione, MSAA, texture HD, nuovo alone della spada laser, audio, controller Xbox, predisposizione per ReShade e DLSS 5.
+Servirà una copia originale del gioco; la lingua sarà quella della propria ISO.
+
+</details>
+
+<p align="center"><b>May the Force be with you.</b> ⭐ Star the repo to follow the progress!</p>
