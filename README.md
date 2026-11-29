@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="screenshots/00_titolo.jpg" width="100%" alt="Star Wars: Obi-Wan title screen running in the PC port">
+  <img src="screenshots/frame_07.jpg" width="100%" alt="Obi-Wan fighting in the Jedi Temple, running in the native PC port">
 </p>
 
 <h1 align="center">⚔️ Star Wars: Obi-Wan — Native PC Port</h1>
