@@ -57,18 +57,6 @@ Obiettivo: **la versione migliore possibile del gioco, fedele all'originale**, c
 ## 📸 Galleria
 
 <p align="center">
-  <img src="screenshots/03_lama_alone.jpg" width="49%">
-  <img src="screenshots/01_menu_missione_ita.jpg" width="49%">
-</p>
-<p align="center">
-  <img src="screenshots/02_coruscant_corridoio.jpg" width="49%">
-  <img src="screenshots/06_coruscant_ponte.jpg" width="49%">
-</p>
-<p align="center">
-  <img src="screenshots/04_attacco_forza.jpg" width="49%">
-  <img src="screenshots/05_colpo_a_terra.jpg" width="49%">
-</p>
-<p align="center">
   <img src="screenshots/07_alone_spada_corridoio.jpg" width="98%">
 </p>
 <p align="center">
@@ -76,7 +64,12 @@ Obiettivo: **la versione migliore possibile del gioco, fedele all'originale**, c
   <img src="screenshots/09_alone_spada_combattimento.jpg" width="49%">
 </p>
 <p align="center">
-  <img src="screenshots/12_palude_padawan.jpg" width="98%">
+  <img src="screenshots/03_lama_alone.jpg" width="49%">
+  <img src="screenshots/04_attacco_forza.jpg" width="49%">
+</p>
+<p align="center">
+  <img src="screenshots/02_coruscant_corridoio.jpg" width="49%">
+  <img src="screenshots/01_menu_missione_ita.jpg" width="49%">
 </p>
 
 <p align="center"><i>Screenshot catturati dal port in esecuzione su PC (RTX 3080 Ti).</i></p>
